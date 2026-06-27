@@ -1,0 +1,25 @@
+CART 交叉验证准确率: 0.5550 (±0.0055)
+CART - Accuracy: 0.5700, F1: 0.4262
+决策树规则已保存至 cart_rules.txt
+Random Forest - Accuracy: 0.5680, F1: 0.4218
+Top 10 important features:
+1. minutes: 0.0301
+2. good: 0.0248
+3. film: 0.0247
+4. predictable: 0.0216
+5. bad: 0.0214
+6. worst: 0.0206
+7. screen: 0.0178
+8. just: 0.0176
+9. plot: 0.0166
+10. nt: 0.0142
+
+随机森林分类报告:
+              precision    recall  f1-score   support
+
+    negative       1.00      0.02      0.04       221
+    positive       0.56      1.00      0.72       279
+
+    accuracy                           0.57       500
+   macro avg       0.78      0.51      0.38       500
+weighted avg       0.76      0.57      0.42       500

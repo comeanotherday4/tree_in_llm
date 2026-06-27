@@ -1,0 +1,25 @@
+|--- minutes <= 0.50
+|   |--- good <= 0.50
+|   |   |--- bad <= 0.50
+|   |   |   |--- predictable <= 0.50
+|   |   |   |   |--- level <= 0.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- level >  0.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- predictable >  0.50
+|   |   |   |   |--- class: 0
+|   |   |--- bad >  0.50
+|   |   |   |--- fans <= 0.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- fans >  0.50
+|   |   |   |   |--- class: 1
+|   |--- good >  0.50
+|   |   |--- premise <= 0.50
+|   |   |   |--- copies <= 0.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- copies >  0.50
+|   |   |   |   |--- class: 0
+|   |   |--- premise >  0.50
+|   |   |   |--- class: 0
+|--- minutes >  0.50
+|   |--- class: 0
